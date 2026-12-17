@@ -1,5 +1,45 @@
 [
   {
+    "id": 583238,
+    "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+    "description": "<p>Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.</p>\n<p>This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.</p>\n<p>Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "February CY2027",
+    "publicPreviewDate": ""
+  },
+  {
+    "id": 577843,
+    "title": "Dynamics 365 Supply Chain Management: Unified Pricing Management: Set prices per price unit for low-value items",
+    "description": "<p>Businesses that sell small, low-value items, such as fasteners, electronic components or packaging, can maintain prices more easily and accurately, without rounding problems from tiny per-unit prices.</p>\n<p>With this feature, Unified Pricing Management supports price units, so you can set a price per batch of units instead of per single unit. For example, you can price an item per 100 or 1,000 units. Unified Pricing Management then calculates the correct line amount from the order quantity.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "March CY2027",
+    "publicPreviewDate": "January CY2027"
+  },
+  {
+    "id": 577845,
+    "title": "Products Dynamics 365 Supply Chain Management: Unified Pricing Management: Attribute-based margin thresholds and tiers for approvals and reporting",
+    "description": "<p>Pricing managers can set margin controls that match how the business actually sells, instead of one threshold for everything. Each product, channel and customer gets the right margin guardrail.</p>\n<p>With this feature, pricing managers can define margin thresholds based on price attributes such as product category, product attributes, channel and customer group. Each threshold can include three margin tiers: floor, target and ceiling. The tiers drive approvals for price overrides and manual discounts that fall below the allowed margin. They also support margin reporting, so teams can see where prices sit against target.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "March CY2027",
+    "publicPreviewDate": "January CY2027"
+  },
+  {
+    "id": 581729,
+    "title": "Dynamics 365 Commerce: Enterprise-Grade Infrastructure Readiness for Dynamics 365 Commerce MCP Server",
+    "description": "<p>This feature establishes enterprise platform readiness for Dynamics 365 Commerce MCP Server through two core capabilities:</p>\n<p><strong>Availability of per-CSU MCP</strong>: Each Commerce Scale Unit (CSU) exposes a Commerce MCP endpoint; enabling agent-ready access to the mapped stores/channels.</p>\n<p><strong>Extensibility pattern for Commerce MCP</strong>: Allows you to add** custom tools **so agentic workflows can support business-specific scenarios.</p>\n<p>This model keeps existing Commerce Engine API callers (storefront, POS, and partner integrations) unchanged, while Commerce Data Exchange continues synchronization with Dynamics 365 F&amp;O HQ.</p>\n<p>The outcome is a secure, scalable, and operable foundation for enterprise agentic commerce scenarios.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "March CY2027",
+    "publicPreviewDate": "January CY2027"
+  },
+  {
+    "id": 580466,
+    "title": "Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
+    "description": "<p>Using Work IQ, users will be able to use Copilot Chat, Cowork and Agents to retrieve data from the most commonly used finance and operations entities. This will provide governed access to critical ERP data and operations through natural language.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "January CY2027",
+    "publicPreviewDate": "November CY2026"
+  },
+  {
     "id": 583100,
     "title": "Microsoft Agent 365: FinOps - Agent value metrics",
     "description": "<p>Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes.</p>",
@@ -228,7 +268,7 @@
     "title": "Work IQ: Enterprise profiles in Work IQ",
     "description": "<p>We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.</p>",
     "status": "In development",
-    "publicDisclosureAvailabilityDate": "December CY2026",
+    "publicDisclosureAvailabilityDate": "January CY2027",
     "publicPreviewDate": ""
   },
   {
@@ -1330,8 +1370,8 @@
   {
     "id": 581866,
     "title": "Planner: Tab support for shared and private channels in Microsoft Teams in GCC, GCC-H and DoD",
-    "description": "<p>Now you can add Microsoft Planner as a tab in shared and private channels in Microsoft Teams, which allows to create and manage tasks directly within the channel.</p>",
-    "status": "In development",
+    "description": "<p>We are not releasing this feature at this time. We apologize for any inconvenience this may cause. Now you can add Microsoft Planner as a tab in shared and private channels in Microsoft Teams, which allows to create and manage tasks directly within the channel.</p>",
+    "status": "Cancelled",
     "publicDisclosureAvailabilityDate": "January CY2027",
     "publicPreviewDate": ""
   },
@@ -1453,7 +1493,7 @@
     "description": "<p>Voice phishing detection helps protect Microsoft Teams users from potential scams during one-to-one calls with people outside their organization. Using AI, Teams analyzes conversations for signs of social engineering and alerts recipients when suspicious activity is detected, helping them recognize potential threats and decide how to proceed.</p>",
     "status": "In development",
     "publicDisclosureAvailabilityDate": "February CY2027",
-    "publicPreviewDate": "December CY2026"
+    "publicPreviewDate": "January CY2027"
   },
   {
     "id": 581739,
@@ -2564,8 +2604,8 @@
     "title": "Work IQ: Memory capabilities expand to agents",
     "description": "<p>A new Work IQ MCP path, /memory/me/coreMemories, gives authorized agents access to a user’s memory profile. This profile enables agents to provide more personalized and relevant assistance. At launch, it includes Custom Instructions, Saved Memories, relevant work account data, and memories derived from chat history. The memory profile will continue to evolve and improve over time.</p>",
     "status": "In development",
-    "publicDisclosureAvailabilityDate": "December CY2026",
-    "publicPreviewDate": ""
+    "publicDisclosureAvailabilityDate": "January CY2027",
+    "publicPreviewDate": "December CY2026"
   },
   {
     "id": 578868,
@@ -2996,7 +3036,7 @@
     "title": "Microsoft Teams: Turn meeting discussions into PowerPoint presentations with Facilitator",
     "description": "<p>When it's time to present what your team decided, you can ask Facilitator to create a PowerPoint presentation from what was said, chats, and shared files in the meeting. It turns the conversation into the slides, whether that's a project update, a proposal, or a readout for leadership. Facilitator can already draft documents in Word, so now your team can also go straight from discussion to a deck.</p>",
     "status": "In development",
-    "publicDisclosureAvailabilityDate": "January CY2027",
+    "publicDisclosureAvailabilityDate": "March CY2027",
     "publicPreviewDate": ""
   },
   {
@@ -4388,7 +4428,7 @@
     "title": "Microsoft Teams: Expanded Markdown support in Microsoft Teams",
     "description": "<p>Microsoft Teams is expanding Markdown support in the compose box, giving you more ways to structure and format messages using familiar Markdown syntax. Create richer, more readable messages while staying in the Markdown authoring experience.</p>",
     "status": "In development",
-    "publicDisclosureAvailabilityDate": "January CY2027",
+    "publicDisclosureAvailabilityDate": "February CY2027",
     "publicPreviewDate": "January CY2027"
   },
   {
@@ -6260,7 +6300,7 @@
     "title": "Microsoft Teams: Event Chat now available for Events optimized for a large audience in GCC, GCC High and DoD",
     "description": "<p>All users in Events larger than 1,000 users or in any Event optimized for a large audience can now chat with one another in a public event chat in GCC, GCC High and DoD.</p>",
     "status": "In development",
-    "publicDisclosureAvailabilityDate": "January CY2027",
+    "publicDisclosureAvailabilityDate": "February CY2027",
     "publicPreviewDate": ""
   },
   {
@@ -8474,8 +8514,8 @@
   {
     "id": 569431,
     "title": "Outlook: Change the organizer of a meeting",
-    "description": "Transfer ownership of a meeting or recurring meeting series to another person in your organization. The new organizer must accept the transfer before it is completed. This helps maintain continuity for long-running meetings while preserving the existing event for attendees. Available in Outlook for Windows and web and Teams calendar.",
-    "status": "In development",
+    "description": "<p>Transfer ownership of a meeting or recurring meeting series to another person in your organization. The new organizer must accept the transfer before it is completed. This helps maintain continuity for long-running meetings while preserving the existing event for attendees. Available in Outlook for Windows and web and Teams calendar.</p>",
+    "status": "Rolling out",
     "publicDisclosureAvailabilityDate": "September CY2026",
     "publicPreviewDate": ""
   },
@@ -8658,8 +8698,8 @@
   {
     "id": 569020,
     "title": "OneDrive: Anchored comments in the PDF viewer",
-    "description": "Microsoft is adding anchored comments to the PDF viewer in OneDrive and SharePoint on the web. Users can attach a comment to a specific spot on a page, to selected text, and collaborate through replies and @mentions — bringing PDF review to parity with commenting in Office documents. This feature will be on by default and requires no admin action.",
-    "status": "In development",
+    "description": "<p>Microsoft is adding anchored comments to the PDF viewer in OneDrive and SharePoint on the web. Users can attach a comment to a specific spot on a page, to selected text, and collaborate through replies and @mentions — bringing PDF review to parity with commenting in Office documents. This feature will be on by default and requires no admin action.</p>",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "October CY2026",
     "publicPreviewDate": ""
   },
@@ -8827,7 +8867,7 @@
     "id": 566856,
     "title": "Microsoft Teams: Additional health signals available for Teams Rooms on Android on Pro Management Portal",
     "description": "<p>Expanded Pro Management Portal (PMP) health monitoring for Teams Rooms on Android by surfacing device health signals including storage health, Teams meeting app, calendar sync, secondary display health and network. When issues are detected, PMP will automatically generate actionable alerts and support ticket creation workflows, enabling IT administrators to proactively identify and triage room health issues before they impact meeting experiences.</p>",
-    "status": "Rolling out",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "November CY2026",
     "publicPreviewDate": ""
   },
@@ -8906,8 +8946,8 @@
   {
     "id": 567887,
     "title": "SharePoint: Viva Connections multi-home site management moving to SharePoint admin center",
-    "description": "Viva Connections multi-home site management is moving from the Microsoft 365 admin center (MAC) to the SharePoint Admin Center (SPAC). Administrators will be able to create and manage multiple Home sites, configure audience targeting, manage home site priority order, and remove Home sites directly from SPAC. Existing entry points in the Microsoft 365 admin center will direct administrators to the new SPAC experience. As part of this update, legacy Viva Connections (VC) instances and draft/enabled management concepts are being deprecated as Viva Connections administration is consolidated into SharePoint Home site management. Existing VC experiences will be upgraded to full Home sites.",
-    "status": "In development",
+    "description": "<p>Viva Connections multi-home site management is moving from the Microsoft 365 admin center (MAC) to the SharePoint Admin Center (SPAC). Administrators will be able to create and manage multiple Home sites, configure audience targeting, manage home site priority order, and remove Home sites directly from SPAC. Existing entry points in the Microsoft 365 admin center will direct administrators to the new SPAC experience. As part of this update, legacy Viva Connections (VC) instances and draft/enabled management concepts are being deprecated as Viva Connections administration is consolidated into SharePoint Home site management. Existing VC experiences will be upgraded to full Home sites.</p>",
+    "status": "Rolling out",
     "publicDisclosureAvailabilityDate": "August CY2026",
     "publicPreviewDate": ""
   },
@@ -9274,8 +9314,8 @@
   {
     "id": 566696,
     "title": "Thumbnail view for PDFs is available in OneDrive and SharePoint on the web",
-    "description": "We are improving PDF navigation in OneDrive and SharePoint on the web by adding a thumbnail view in the PDF viewer. Users will be able to open a thumbnail panel to visually browse pages in a PDF and jump directly to a selected page.\nThis update helps users navigate long PDFs more quickly, especially when they need to find a visual section, page layout, chart, image, or form page without scrolling page by page.",
-    "status": "In development",
+    "description": "<p>We are improving PDF navigation in OneDrive and SharePoint on the web by adding a thumbnail view in the PDF viewer. Users will be able to open a thumbnail panel to visually browse pages in a PDF and jump directly to a selected page.<br>\nThis update helps users navigate long PDFs more quickly, especially when they need to find a visual section, page layout, chart, image, or form page without scrolling page by page.</p>",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "August CY2026",
     "publicPreviewDate": ""
   },
@@ -9482,8 +9522,8 @@
   {
     "id": 566695,
     "title": "OneDrive: Block screen capture for sensitivity-labeled PDFs in the OneDrive and SharePoint web viewer",
-    "description": "The OneDrive and SharePoint web PDF viewer will block screen capture in Microsoft Edge when users open PDFs whose sensitivity (MIP) label without Copy (EXTRACT) permission.",
-    "status": "In development",
+    "description": "<p>The OneDrive and SharePoint web PDF viewer will block screen capture in Microsoft Edge when users open PDFs whose sensitivity (MIP) label without Copy (EXTRACT) permission.</p>",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "August CY2026",
     "publicPreviewDate": ""
   },
@@ -11818,8 +11858,8 @@
   {
     "id": 559389,
     "title": "Outlook: View, edit & share Copilot Pages with Outlook for Android",
-    "description": "Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go.",
-    "status": "In development",
+    "description": "<p>Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
+    "status": "Cancelled",
     "publicDisclosureAvailabilityDate": "July CY2026",
     "publicPreviewDate": ""
   },
@@ -11850,8 +11890,8 @@
   {
     "id": 557682,
     "title": "SharePoint: Entra B2B integration for external sharing in OneDrive & SharePoint",
-    "description": "OneDrive and SharePoint will use Microsoft Entra B2B as the invitation and authentication method for external users, replacing the legacy SharePoint One Time Passcode (SPO OTP) experience. External sharing will automatically create B2B guest accounts in your directory, delivering consistent external collaboration across Microsoft 365, stronger guest identity management, and modern security aligned with Microsoft Entra standards.",
-    "status": "In development",
+    "description": "<p>OneDrive and SharePoint will use Microsoft Entra B2B as the invitation and authentication method for external users, replacing the legacy SharePoint One Time Passcode (SPO OTP) experience. External sharing will automatically create B2B guest accounts in your directory, delivering consistent external collaboration across Microsoft 365, stronger guest identity management, and modern security aligned with Microsoft Entra standards.</p>",
+    "status": "Rolling out",
     "publicDisclosureAvailabilityDate": "April CY2026",
     "publicPreviewDate": "May CY2026"
   },
@@ -13786,9 +13826,9 @@
   {
     "id": 547828,
     "title": "Microsoft Edge: Protected Clipboard",
-    "description": "Admins shouldn’t have to choose between locking down copy/paste and risking data leaks. Protected Clipboard offers a smarter way for keeping sensitive data safe without disrupting user workflows. Leveraging Purview DLP policies to define trusted boundaries across managed cloud apps. Data inside those admin defined boundaries can stay protected while external data can enter if needed. Granular control for admins. Seamless productivity for users. ",
+    "description": "<p>Admins shouldn’t have to choose between locking down copy/paste and risking data leaks. Protected Clipboard offers a smarter way for keeping sensitive data safe without disrupting user workflows. Leveraging Purview DLP policies to define trusted boundaries across managed cloud apps. Data inside those admin defined boundaries can stay protected while external data can enter if needed. Granular control for admins. Seamless productivity for users.</p>",
     "status": "In development",
-    "publicDisclosureAvailabilityDate": "December CY2026",
+    "publicDisclosureAvailabilityDate": "March CY2027",
     "publicPreviewDate": ""
   },
   {
@@ -13796,7 +13836,7 @@
     "title": "Microsoft Edge: Watermarking Protection",
     "description": "<p>Watermarking Protection in Microsoft Edge helps organizations visibly reinforce data protection policies by overlaying a persistent watermark on sensitive content viewed in the browser. This feature is designed to deter unauthorized sharing, support compliance efforts, and increase user awareness when handling confidential information.</p>",
     "status": "In development",
-    "publicDisclosureAvailabilityDate": "December CY2026",
+    "publicDisclosureAvailabilityDate": "March CY2027",
     "publicPreviewDate": ""
   },
   {
@@ -16986,8 +17026,8 @@
   {
     "id": 497132,
     "title": "SharePoint: Text Editor Copilot 'Refine' update ",
-    "description": "SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content. ",
-    "status": "In development",
+    "description": "<p>SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content.</p>",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "July CY2025",
     "publicPreviewDate": ""
   },
@@ -18162,16 +18202,16 @@
   {
     "id": 484054,
     "title": "SharePoint: Design Ideas for Blank Flexible Sections",
-    "description": "When you add a blank flexible section to your page, you will now be able to open up the Design Ideas panel to get blank section suggestions just as you can for standard sections. ",
-    "status": "In development",
+    "description": "<p>When you add a blank flexible section to your page, you will now be able to open up the Design Ideas panel to get blank section suggestions just as you can for standard sections.</p>",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "March CY2025",
     "publicPreviewDate": ""
   },
   {
     "id": 484053,
     "title": "SharePoint: Design Ideas Suggests Images from Org Assets ",
-    "description": "SharePoint Design ideas can now pull from your Org Asset images to use within design ideas. If available when performing image suggestion, the first 3 ideas will show suggestions with images from org assets, whereas the rest of the ideas will use stock images. ",
-    "status": "In development",
+    "description": "<p>SharePoint Design ideas can now pull from your Org Asset images to use within design ideas. If available when performing image suggestion, the first 3 ideas will show suggestions with images from org assets, whereas the rest of the ideas will use stock images.</p>",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "March CY2025",
     "publicPreviewDate": ""
   },
@@ -19490,10 +19530,10 @@
   {
     "id": 115482,
     "title": "Microsoft 365: Information Barriers (IB) upgrading from IB v1 to IB v2 with new capabilities",
-    "description": "Information Barriers (IB) V2 brings new capabilities including larger segment scale support, multi-segment support, and flexible people discoverability etc. Existing IB v1 tenants require an upgrade to IB v2 to take advantage of these new capabilities. This roadmap item is intended only for all IB v1 customers. All other customers will get IB v2 capabilities when they enable IB in their tenants. IB v2 upgrade will be opt-in.",
+    "description": "<p>Information Barriers (IB) V2 brings new capabilities including larger segment scale support, multi-segment support, and flexible people discoverability etc. Existing IB v1 tenants require an upgrade to IB v2 to take advantage of these new capabilities. This roadmap item is intended only for all IB v1 customers. All other customers will get IB v2 capabilities when they enable IB in their tenants. IB v2 upgrade will be opt-in.</p>",
     "status": "In development",
-    "publicDisclosureAvailabilityDate": "January CY2027",
-    "publicPreviewDate": "October CY2025"
+    "publicDisclosureAvailabilityDate": "September CY2027",
+    "publicPreviewDate": "March CY2027"
   },
   {
     "id": 396782,
