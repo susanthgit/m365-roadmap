@@ -1,5 +1,37 @@
 [
   {
+    "id": 583626,
+    "title": "SharePoint: Target news notifications to a specific audience",
+    "description": "<p>Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and readers no longer need to follow the site to be notified.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "January CY2027",
+    "publicPreviewDate": ""
+  },
+  {
+    "id": 583361,
+    "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+    "description": "<p>Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time.</p>\n<p>When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task.</p>\n<p>This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "January CY2027",
+    "publicPreviewDate": ""
+  },
+  {
+    "id": 583236,
+    "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+    "description": "<p>The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime.</p>\n<p>This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on:</p>\n<ul>\n<li>If the user launching the app has no license and is not covered by a spending policy for Copilot Managed Runtime, the auto-claim policy will assign them a license.</li>\n<li>Users covered by a spending policy for Copilot Managed Runtime won't be assigned a license, and their app launches will continue to consume Copilot Credits. A setting to also assign available licenses to these users will be available at release.</li>\n<li>This change applies only to app launches. Building apps on Copilot Managed Runtime isn't affected.</li>\n</ul>\n<p>The change happens automatically. No admin action is required.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "February CY2027",
+    "publicPreviewDate": ""
+  },
+  {
+    "id": 573622,
+    "title": "Dynamics 365 Business Central: Finland - Install Finland localization as an extension to the base app",
+    "description": "<p>The localized version for Finland is available as a set of extensions on the W1 base app. This version includes a data upgrade feature to simplify the transition from the previous localization. This release moves the product closer to full delocalization, so ISVs can reach a wider market. Some features move to the base app or become global apps, while others stay specific to the Finish market.</p>",
+    "status": "In development",
+    "publicDisclosureAvailabilityDate": "March CY2027",
+    "publicPreviewDate": "December CY2026"
+  },
+  {
     "id": 583238,
     "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
     "description": "<p>Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.</p>\n<p>This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.</p>\n<p>Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.</p>",
@@ -2355,7 +2387,7 @@
     "id": 579860,
     "title": "Microsoft Teams: Tenant policy controls who can record and transcribe",
     "description": "<p>Teams administrators can use meeting policies to control who can start recording and transcription, helping organizations apply consistent meeting settings. Administrators can restrict these permissions to organizers and co-organizers or extend them to presenters. They can also determine whether meeting organizers can modify these settings or whether they are enforced by policy.</p>",
-    "status": "In development",
+    "status": "Rolling out",
     "publicDisclosureAvailabilityDate": "December CY2026",
     "publicPreviewDate": ""
   },
@@ -5339,7 +5371,7 @@
     "id": 576781,
     "title": "PowerApps: Building modern apps - Modernize model-driven apps with the header and navigation refresh feature",
     "description": "<p>The header and navigation refresh feature delivers a modern, intuitive, and efficient model app experience across the app shell, form pages, and view pages. This update improves visual clarity, reduces vertical space usage, and aligns with modern Microsoft 365 design patterns.</p>\n<p>As the feature transitions to general availability (GA), the refreshed experience remains opt-in, allowing makers to control adoption and validate the experience at their own pace. Makers can switch between the classic and refreshed experience using the <strong>Header and navigation refresh</strong> app setting:</p>\n<ul>\n<li><strong>Auto (default)</strong>: The new experience is off for apps, except those apps created using Plans.</li>\n<li><strong>Yes</strong>: Turns on the new header and navigation experience.</li>\n<li><strong>No</strong>: Keeps the classic header and navigation experience.</li>\n</ul>\n<p>Key aspects include:</p>\n<ul>\n<li><strong>Modern app header</strong>: A simplified header layout with improved spacing and icons that align with modern Microsoft 365 design patterns and enhance brand coherence across apps.</li>\n<li><strong>Streamlined sitemap</strong>: A cleaner, more readable sitemap structure that helps you find what you need faster.</li>\n<li><strong>More working space on forms</strong>: The command bar is now the only element fixed at the top of the page — the summary area and form header scroll off with the rest of the form, giving users more room to work. When the form header scrolls out of view, a <strong>condensed sticky header</strong> attaches below the command bar so the record is always identifiable.</li>\n<li><strong>More responsive form header</strong>: The form header adapts more gracefully across window sizes and content densities.</li>\n<li><strong>Tighter spacing and margins</strong>: Targeted adjustments across the app improve consistency, readability, and overall page density.</li>\n<li><strong>New command ordering</strong>: Injected system commands like <strong>Show As</strong> and <strong>Show Chart</strong> now appear in the third position, after <strong>New</strong> and <strong>Delete</strong>.</li>\n</ul>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2609.1</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>\n<p>Business Value:</p>\n<p>The refreshed header and navigation experience provides a cleaner, more efficient layout across the app shell, forms, and views. These updates help you work efficiently by increasing your working area on forms and views, reducing the time you spend navigating pages, and aligning the experience with the latest Microsoft 365 design patterns.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
-    "status": "Rolling out",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "September CY2026",
     "publicPreviewDate": "May CY2025"
   },
@@ -6539,7 +6571,7 @@
     "id": 571400,
     "title": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector",
     "description": "<p>Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins.</p>",
-    "status": "In development",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "December CY2026",
     "publicPreviewDate": "November CY2026"
   },
@@ -8627,7 +8659,7 @@
     "id": 569208,
     "title": "SharePoint: HTML pages",
     "description": "<p>Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages.</p>",
-    "status": "Rolling out",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "October CY2026",
     "publicPreviewDate": ""
   },
@@ -10570,8 +10602,8 @@
   {
     "id": 561035,
     "title": "Microsoft Edge: Allow M365 authentication popups in work profiles",
-    "description": "<p>When users are signed in with a work account, some Microsoft 365 sites (for example, microsoft.com, cloud.microsoft, and microsoft365.com) may open authentication pop-up windows to Microsoft sign-in endpoints such as login.microsoftonline.com, login.live.com, or login.microsoft.com. These pop-ups are required to complete sign-in. Microsoft Edge now allows authentication pop-up windows from Microsoft first party services by default. Admins can control availability to this feature using the M365AuthPopupsInWorkEnabled policy.</p>",
-    "status": "In development",
+    "description": "<p>When users are signed in with a work account, some Microsoft 365 sites (for example, microsoft.com, cloud.microsoft, and microsoft365.com) may open authentication pop-up windows to Microsoft sign-in endpoints such as login.microsoftonline.com, login.live.com, or login.microsoft.com. These pop-ups are required to complete sign-in. Microsoft Edge now allows authentication pop-up windows from Microsoft first party services by default. Admins can control availability to this feature using the M365AuthPopupsInWorkEnabled policy. Note: We have made the decision to cancel this planned release. We apologize for any inconvenience this may cause.</p>",
+    "status": "Cancelled",
     "publicDisclosureAvailabilityDate": "November CY2026",
     "publicPreviewDate": ""
   },
@@ -13672,14 +13704,6 @@
     "publicPreviewDate": ""
   },
   {
-    "id": 551198,
-    "title": "Microsoft Edge: v.145 - Navigation management for Progress Web Apps",
-    "description": "Microsoft Edge has improved how a Progressive Web App (PWA) handles user navigation. When a user clicks a link, the browser will determine whether it should launch the installed PWA or open a new browser tab to give users a more seamless experience.",
-    "status": "Launched",
-    "publicDisclosureAvailabilityDate": "February CY2026",
-    "publicPreviewDate": ""
-  },
-  {
     "id": 551196,
     "title": "Microsoft Viva: Copilot Analytics - Copilot configuration insights in the Copilot Dashboard Readiness page",
     "description": "The Copilot Dashboard’s updated Readiness page provides IT leaders with tailored Copilot configuration recommendations. Th suggested settings are meant to streamline deployment, enhance user experience, and help users get most out of Microsoft 365 Copilot, Copilot Chat and agents. #copilotcontrolsystem",
@@ -13878,14 +13902,6 @@
     "status": "Launched",
     "publicDisclosureAvailabilityDate": "February CY2026",
     "publicPreviewDate": "January CY2026"
-  },
-  {
-    "id": 547825,
-    "title": "Microsoft Teams: Queues app historical reporting supports 45 days of data",
-    "description": "Historical reporting within Queues app will now support 45 days of historical data. The report will default a 7-day range with ability to customize the reporting range with up to 45 days of history.",
-    "status": "Launched",
-    "publicDisclosureAvailabilityDate": "February CY2026",
-    "publicPreviewDate": ""
   },
   {
     "id": 547837,
@@ -15227,7 +15243,7 @@
     "id": 519571,
     "title": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors",
     "description": "<p>A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot. This report provides insights into overall connector activity, and connector powered response patterns over time, along with detailed user-level connectors adoption data. With these analytics, admins can monitor adoption, identify usage patterns, and optimize Copilot experiences to drive greater value across their organization. #copilotcontrolsystem</p>",
-    "status": "Rolling out",
+    "status": "Launched",
     "publicDisclosureAvailabilityDate": "November CY2026",
     "publicPreviewDate": "June CY2026"
   },
@@ -15958,14 +15974,6 @@
     "status": "In development",
     "publicDisclosureAvailabilityDate": "January CY2027",
     "publicPreviewDate": "June CY2026"
-  },
-  {
-    "id": 503593,
-    "title": "Microsoft Edge: v.145 - Adding protection against malicious sideloaded extensions",
-    "description": "Microsoft Edge will detect and revoke malicious sideloaded extensions.",
-    "status": "Launched",
-    "publicDisclosureAvailabilityDate": "February CY2026",
-    "publicPreviewDate": ""
   },
   {
     "id": 503553,
@@ -16800,14 +16808,6 @@
     "publicPreviewDate": ""
   },
   {
-    "id": 498641,
-    "title": "Microsoft Edge: v.145 - Add “Summarize” and “Explain” Copilot actions in PDF reader",
-    "description": "Microsoft Edge will expand its existing “Ask Copilot” integration in the built-in PDF reader by introducing two new actions — “Summarize” and “Explain.” These options will allow users to generate a concise overview or simplify complex content within a PDF or selected portion. The new actions build on the existing “Ask Copilot” integration and follow the same enterprise controls and policies.",
-    "status": "Launched",
-    "publicDisclosureAvailabilityDate": "February CY2026",
-    "publicPreviewDate": ""
-  },
-  {
     "id": 499076,
     "title": "Microsoft Purview Compliance Portal: Information Protection- Scan existing files in SharePoint and OneDrive for business for sensitive information",
     "description": "<p>This new capability will enable admins to scan existing files at rest in SharePoint or OneDrive for business for sensitive data.</p>",
@@ -16853,14 +16853,6 @@
     "description": "This integrates popular third-party citation providers under the Word Reference tab, helping users efficiently complete their reference lists.",
     "status": "In development",
     "publicDisclosureAvailabilityDate": "July CY2025",
-    "publicPreviewDate": ""
-  },
-  {
-    "id": 498897,
-    "title": "Outlook: Global Address List Redesign",
-    "description": "The Global Address List, or Address Book, is getting a major visual redesign to make it easier to navigate, show more contact information in the search results list, improve its accessibility, and improve its appearance overall. This window is accessible via the To/Cc/Bcc buttons in the email compose form. #newoutlookforwindows",
-    "status": "Launched",
-    "publicDisclosureAvailabilityDate": "October CY2025",
     "publicPreviewDate": ""
   },
   {
@@ -17317,14 +17309,6 @@
     "description": "When composing a message in the new Outlook for Windows and Outlook on the web, there will be a new Graphics button under the Insert ribbon tab. This opens a panel that will allow users to search and pick from a large selection of emoji, stock photos, and stickers, which are inserted into the message when selected. #newoutlookforwindows",
     "status": "Rolling out",
     "publicDisclosureAvailabilityDate": "April CY2026",
-    "publicPreviewDate": ""
-  },
-  {
-    "id": 495466,
-    "title": "Outlook: Editor (Proofing and Spellcheck) ",
-    "description": "Automatic spelling and grammar checking when composing an email message. Corrections are underlined on the draft, and clicking on them reveals suggested corrections.",
-    "status": "Launched",
-    "publicDisclosureAvailabilityDate": "October CY2025",
     "publicPreviewDate": ""
   },
   {
@@ -18120,14 +18104,6 @@
     "publicPreviewDate": ""
   },
   {
-    "id": 483487,
-    "title": "Outlook: New Outlook for Windows - Reply To header",
-    "description": "Users will be able to toggle a \"Reply to\" field in the email compose form, which will allow them to add one or multiple addresses which will be used as the recipients for any replies to that message. #newoutlookforwindows",
-    "status": "Launched",
-    "publicDisclosureAvailabilityDate": "May CY2025",
-    "publicPreviewDate": ""
-  },
-  {
     "id": 482411,
     "title": "SharePoint: Design ideas for quick links webpart ",
     "description": "Design Ideas now provides formatting suggestions for the quick links webpart. This includes suggesting icons and images for a given link, as well as showing how the webpart would look with different card sizes, for single quick link webparts in a section.",
@@ -18189,14 +18165,6 @@
     "description": "<p>SharePoint agents' usage statistics would be aggregated across all SharePoint sites and available for the tenant admin persona. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
     "status": "Cancelled",
     "publicDisclosureAvailabilityDate": "December CY2025",
-    "publicPreviewDate": ""
-  },
-  {
-    "id": 483488,
-    "title": "Outlook: External tag in contact suggestions",
-    "description": "An \"External\" tag will be added to contact suggestions that appear in the dropdown when entering contacts in the email compose form in the new Outlook for Windows. #newoutlookforwindows",
-    "status": "Launched",
-    "publicDisclosureAvailabilityDate": "May CY2025",
     "publicPreviewDate": ""
   },
   {
